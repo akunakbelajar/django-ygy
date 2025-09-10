@@ -1,0 +1,85 @@
+{% extends "base.html" %} 
+
+{% load static %} 
+
+{% block title %}Store{% endblock %}
+
+{% block content %}
+
+<h2 class="home-page">Selamat datang di Store</h2>
+
+<p class="home-header">Halo, <b>{{ user.username }}</b> apa yang kamu cari?</p>
+<div class="shop">
+
+     {% comment %} Penjualan 1  {% endcomment %}
+  <div class="card">
+    <img src="{% static 'users/images/dell.jpg' %}" alt="Monitor Dell" />
+    <h2 class="info-st">Monitor Dell 19,5 inch full hd 4K</h2>
+    <p class="desc-st">
+      Rasakan pengalaman visual yang jernih dan detail dengan Monitor Dell 19,5
+      inch Full HD 4K.
+    </p>
+    <button type="button" onclick="openPopup()">Checkout</button>
+  </div>
+  <!-- Popup -->
+  <div id="popup" class="popup">
+    <div class="popup-content">
+      <span class="close-btn" onclick="closePopup()">&times;</span>
+      <h2>Terimakasih Telah berbelanja di kami</h2>
+      <p class="info-checkout">
+        Pesanan Berhasil ,Belanjaan mu sedang kami siapkan,
+        Kami akan segera memprosesnya,
+        Terima kasih telah berbelanja bersama kami 😊
+      </p>
+      <button class="buy-button" type="button">Belanja</button>
+    </div>
+  </div>
+
+   {% comment %} Penjualan 2 {% endcomment %}
+<div class="shop">
+  <div class="card">
+    <img src="{% static 'users/images/dell.jpg' %}" alt="Monitor LG" />
+    <h2 class="info-st">Monitor LG 19,5 inch full hd 4K</h2>
+    <p class="desc-st">
+      Rasakan pengalaman visual yang jernih dan detail dengan Monitor LG  19,5 inch Full HD 4K.
+    </p>
+    <button type="button" onclick="openPopup()">Checkout</button>
+  </div>
+  <!-- Popup -->
+  <div id="popup" class="popup">
+    <div class="popup-content">
+      <span class="close-btn" onclick="closePopup()">&times;</span>
+      <h2>Terimakasih Telah Berbelanja</h2>
+      <p>
+         Pesanan Berhasil ,Belanjaan mu sedang kami siapkan 
+        , Kami akan segera memprosesnya 
+        ,Terima kasih telah berbelanja bersama kami
+      </p>
+    </div>
+  </div>
+
+   {% comment %} penjualan 3 {% endcomment %}
+<div class="shop">
+  <div class="card">
+    <img src="{% static 'users/images/dell.jpg' %}" alt="Monitor Dell" />
+    <h2 class="info-st">Monitor Dell 19,5 inch full hd 4K</h2>
+    <p class="desc-st">
+      Rasakan pengalaman visual yang jernih dan detail dengan Monitor Dell 19,5
+      inch Full HD 4K.
+    </p>
+    <button type="button" onclick="openPopup()">Checkout</button>
+  </div>
+  <!-- Popup -->
+  <div id="popup" class="popup">
+    <div class="popup-content">
+      <span class="close-btn" onclick="closePopup()">&times;</span>
+      <h2>Terimakasih Telah berbelanja di kami</h2>
+      <p>
+         Pesanan Berhasil ,Belanjaan mu sedang kami siapkan 
+        , Kami akan segera memprosesnya 
+        ,Terima kasih telah berbelanja bersama kami
+      </p>
+    </div>
+  </div>
+
+{% endblock %}
